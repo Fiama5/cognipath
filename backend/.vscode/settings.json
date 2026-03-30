@@ -1,0 +1,21 @@
+{
+  "editor.wordWrap": "on",
+  "workbench.iconTheme": "material-icon-theme",
+
+  "material-icon-theme.files.associations": {
+    "*.module.ts": "nest-module",
+    "*.service.ts": "nest-service",
+    "*.controller.ts": "nest-controller",
+    "*.guard.ts": "nest-guard",
+    "*.middleware.ts": "nest-middleware",
+    "*.interceptor.ts": "nest-interceptor",
+    "*.pipe.ts": "nest-pipe",
+    "*.decorator.ts": "nest-decorator",
+    "*.dto.ts": "nest-dto",
+    "*.entity.ts": "nest-entity",
+    "*.gateway.ts": "nest-gateway",
+    "*.filter.ts": "nest-filter",
+    "*.resolver.ts": "nest-resolver",
+    "schema.prisma": "prisma"
+  }
+}
